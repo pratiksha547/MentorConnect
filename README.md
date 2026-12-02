@@ -19,6 +19,4 @@ Demo accounts:
 Public signup permits Student and Mentor. Admin is seeded separately.
 This is an academic project starter. For real deployment add HTTPS, rate limiting, email verification, backups and institutional security review.
 =======
-# MentorConnect
-Student Mentorship and Connection Platform
->>>>>>> cb1a105a96529dda3c401a986a0b26d4af63c6ad
+
