@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # MentorConnect – Student Mentorship System
 Complete starter implementation using HTML, CSS, Bootstrap, JavaScript, Node.js, Express and PostgreSQL.
 
