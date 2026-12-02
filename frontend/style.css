@@ -1,0 +1,282 @@
+
+/* 1. BODY STYLING */
+body {
+    background: #f5f7fc;
+    color: #19263d;
+    font-family: system-ui, Segoe UI, sans-serif;
+}
+
+/* 2. NAVIGATION BAR */
+.app-nav {
+    background: #152746;
+}
+
+/* 3. HERO SECTION */
+.hero {
+    background: linear-gradient(120deg, #fff, #eaf0ff);
+    border: 1px solid #dce5fb;
+    padding: 55px !important;
+}
+
+/* 4. HERO HEADING */
+.hero h1 span {
+    color: #4169e1;
+}
+
+/* 5. EYEBROW TEXT */
+.eyebrow {
+    font-size: .75rem;
+    letter-spacing: 2px;
+    color: #536caa;
+    font-weight: 800;
+}
+
+/* 6. FEATURE, PANEL, STAT AND ITEM */
+.feature, .panel, .stat, .item {
+    background: #fff;
+    border: 1px solid #e4e9f2;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* 7. FEATURE PARAGRAPH */
+.feature p {
+    color: #718096;
+    margin: 8px 0 0;
+}
+
+/* 8. PANEL SPACING */
+.panel {
+    margin-bottom: 16px;
+}
+
+/* 9. PRIMARY BUTTON */
+.btn-primary {
+    background: #4169e1;
+    border-color: #4169e1;
+}
+
+/* 10. NAVIGATION TABS */
+.navtabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+}
+
+/* 11. NAVIGATION TAB BUTTONS */
+.navtabs button {
+    border: 1px solid #dce2ed;
+    background: white;
+    border-radius: 9px;
+    padding: 9px 13px;
+}
+
+/* 12. ACTIVE NAVIGATION TAB */
+.navtabs button.active {
+    background: #152746;
+    color: white;
+}
+
+/* 13. STATISTICS SECTION */
+.stat strong {
+    display: block;
+    font-size: 2rem;
+    color: #152746;
+}
+
+/* 14. ITEM SECTION */
+.item {
+    height: 100%;
+}
+
+/* 15. TAG STYLING */
+.tag {
+    background: #edf1ff;
+    color: #405ba5;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: .78rem;
+}
+
+/* 16. FORM CONTROLS */
+.form-control, .form-select {
+    padding: .7rem;
+}
+
+/* 17. TOAST NOTIFICATION */
+.toastbox {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: #152746;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: none;
+    z-index: 5;
+}
+
+/* 18. MUTED TEXT */
+.muted {
+    color: #718096;
+}
+
+/* 19. TABLE HEADER */
+.table thead {
+    background: #edf1f8;
+}
+
+/* 20. RESPONSIVE DESIGN */
+@media(max-width:600px) {
+
+    .hero {
+        padding: 25px !important;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+}
+
+/* 1. BODY STYLING */
+body {
+    background: #f5f7fc;
+    color: #19263d;
+    font-family: system-ui, Segoe UI, sans-serif;
+}
+
+/* 2. NAVIGATION BAR */
+.app-nav {
+    background: #152746;
+}
+
+/* 3. HERO SECTION */
+.hero {
+    background: linear-gradient(120deg, #fff, #eaf0ff);
+    border: 1px solid #dce5fb;
+    padding: 55px !important;
+}
+
+/* 4. HERO HEADING */
+.hero h1 span {
+    color: #4169e1;
+}
+
+/* 5. EYEBROW TEXT */
+.eyebrow {
+    font-size: .75rem;
+    letter-spacing: 2px;
+    color: #536caa;
+    font-weight: 800;
+}
+
+/* 6. FEATURE, PANEL, STAT AND ITEM */
+.feature, .panel, .stat, .item {
+    background: #fff;
+    border: 1px solid #e4e9f2;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* 7. FEATURE PARAGRAPH */
+.feature p {
+    color: #718096;
+    margin: 8px 0 0;
+}
+
+/* 8. PANEL SPACING */
+.panel {
+    margin-bottom: 16px;
+}
+
+/* 9. PRIMARY BUTTON */
+.btn-primary {
+    background: #4169e1;
+    border-color: #4169e1;
+}
+
+/* 10. NAVIGATION TABS */
+.navtabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+}
+
+/* 11. NAVIGATION TAB BUTTONS */
+.navtabs button {
+    border: 1px solid #dce2ed;
+    background: white;
+    border-radius: 9px;
+    padding: 9px 13px;
+}
+
+/* 12. ACTIVE NAVIGATION TAB */
+.navtabs button.active {
+    background: #152746;
+    color: white;
+}
+
+/* 13. STATISTICS SECTION */
+.stat strong {
+    display: block;
+    font-size: 2rem;
+    color: #152746;
+}
+
+/* 14. ITEM SECTION */
+.item {
+    height: 100%;
+}
+
+/* 15. TAG STYLING */
+.tag {
+    background: #edf1ff;
+    color: #405ba5;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: .78rem;
+}
+
+/* 16. FORM CONTROLS */
+.form-control, .form-select {
+    padding: .7rem;
+}
+
+/* 17. TOAST NOTIFICATION */
+.toastbox {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: #152746;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: none;
+    z-index: 5;
+}
+
+/* 18. MUTED TEXT */
+.muted {
+    color: #718096;
+}
+
+/* 19. TABLE HEADER */
+.table thead {
+    background: #edf1f8;
+}
+
+/* 20. RESPONSIVE DESIGN */
+@media(max-width:600px) {
+
+    .hero {
+        padding: 25px !important;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+}
