@@ -16,7 +16,4 @@ Demo accounts:
 - mentor@mentorconnect.local / Mentor@123
 - student@mentorconnect.local / Student@123
 
-Public signup permits Student and Mentor. Admin is seeded separately.
-This is an academic project starter. For real deployment add HTTPS, rate limiting, email verification, backups and institutional security review.
-=======
 
